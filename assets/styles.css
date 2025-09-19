@@ -1,0 +1,77 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle, #5ba8ff, #003366);
+  font-family: Arial, sans-serif;
+}
+
+.telefono {
+  background: #87ceeb;
+  width: 280px;
+  padding: 30px 20px;
+  border-radius: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pantalla {
+  background: #cde6c7;
+  border-radius: 10px;
+  width: 80%;
+  height: 75px;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 5px 10px;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 30%;
+  width: 70px;
+  height: 70px;
+  font-size: 1.2em;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #666;
+}
+
+.controles {
+  display: flex;
+  gap: 20px;
+}
+
+.borrar,
+.limpiar {
+  border-radius: 15px;
+  width: 80px;
+  height: 45px;
+  font-size: 1.1em;
+}
+
+.borrar {
+  background: #e67e22;
+}
+
+
+
+.limpiar {
+  background: #e74c3c;
+}
